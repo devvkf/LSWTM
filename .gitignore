@@ -1,0 +1,15 @@
+# CMake build output
+/build/
+/build-*/
+/.claude/worktrees/
+/cmake-build-*/
+
+# FetchContent dependencies (downloaded on configure/build)
+/.deps/
+/_deps/
+
+# IDE / editor state
+/.idea/
+/.vscode/
+*.swp
+*.swo
